@@ -418,4 +418,39 @@ a {
   * {
     transition-duration: 0.01ms !important;
   }
+
+    .rol::after {
+    animation: none;
+  }
+}
+
+/* ---------- Efecto de escritura ---------- */
+.rol {
+  min-height: 1.6em;
+}
+
+.rol::after {
+  content: "|";
+  margin-left: 2px;
+  color: var(--acento);
+  animation: parpadeo 1s steps(1) infinite;
+}
+
+@keyframes parpadeo {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ---------- Botón de CV según idioma ---------- */
+.cv-en {
+  display: none;
+}
+
+html[lang="en"] .cv-en {
+  display: inline-block;
+}
+
+html[lang="en"] .cv-es {
+  display: none;
 }

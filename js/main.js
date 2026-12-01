@@ -50,3 +50,4 @@ const observador = new IntersectionObserver(
 );
 
 elementos.forEach((el) => observador.observe(el));
+
