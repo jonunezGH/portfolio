@@ -361,3 +361,61 @@ a {
   background: var(--acento);
   color: var(--fondo);
 }
+
+/* ---------- Efectos ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.tarjeta,
+.chips li,
+.techs li,
+.contactos a,
+.boton {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta:hover,
+.contactos a:hover {
+  transform: translateY(-4px);
+  border-color: var(--acento);
+  box-shadow: 0 10px 30px rgba(68, 201, 255, 0.15);
+}
+
+.chips li:hover,
+.techs li:hover {
+  transform: translateY(-3px);
+  border-color: var(--acento);
+}
+
+.boton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(68, 201, 255, 0.35);
+}
+
+.foto {
+  transition: box-shadow 0.4s ease;
+  box-shadow: 0 0 0 rgba(68, 201, 255, 0);
+}
+
+.foto:hover {
+  box-shadow: 0 0 40px rgba(68, 201, 255, 0.45);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
