@@ -1,0 +1,363 @@
+/* ---------- Colores y base ---------- */
+:root {
+  --fondo: #070a1f;
+  --panel: #0f1530;
+  --linea: #222c55;
+  --texto: #e8ecff;
+  --suave: #9aa6d1;
+  --acento: #44c9ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Menú ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: rgba(7, 10, 31, 0.9);
+  border-bottom: 1px solid var(--linea);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: var(--suave);
+}
+
+.nav a:hover {
+  color: var(--acento);
+}
+/* ---------- Portada ---------- */
+.hero {
+      display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 8vw, 5rem);
+  line-height: 1.05;
+}
+
+.rol {
+  color: var(--acento);
+  font-size: 1.3rem;
+  margin: 12px 0 20px;
+}
+
+.intro {
+  max-width: 55ch;
+  color: var(--suave);
+  margin-bottom: 28px;
+}
+
+.boton {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--acento);
+  color: var(--fondo);
+  font-weight: 600;
+}
+
+.boton:hover {
+  filter: brightness(1.15);
+}
+
+/* ---------- Secciones ---------- */
+.seccion {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 64px 24px 8px;
+}
+
+.seccion h2 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+.seccion h3 {
+  font-size: 1.1rem;
+  margin: 20px 0 10px;
+}
+
+.seccion p {
+  color: var(--suave);
+  margin-bottom: 14px;
+}
+
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+}
+
+.datos dt {
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+
+.datos dd {
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* ---------- Tarjeta de proyecto ---------- */
+.tarjeta {
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.detalle {
+  margin-bottom: 14px;
+}
+
+.tarjeta ul {
+  padding-left: 20px;
+  color: var(--suave);
+}
+
+.tarjeta li {
+  margin-bottom: 6px;
+}
+
+/* ---------- Habilidades ---------- */
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips li {
+  padding: 6px 14px;
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+}
+
+/* ---------- Experiencia ---------- */
+.linea-tiempo {
+  border-left: 2px solid var(--linea);
+  margin-left: 6px;
+}
+
+.puesto {
+  position: relative;
+  padding: 0 0 28px 28px;
+}
+
+.puesto::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--acento);
+}
+
+.puesto h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.puesto ul {
+  padding-left: 20px;
+  color: var(--suave);
+}
+
+.puesto li {
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  font-size: 1.5rem;
+  margin-top: 24px;
+}
+
+.formacion p {
+  color: var(--suave);
+  margin-bottom: 18px;
+}
+
+.formacion strong {
+  color: var(--texto);
+}
+
+/* ---------- Contacto ---------- */
+.contactos {
+  display: grid;
+  gap: 12px;
+  max-width: 440px;
+  margin-top: 20px;
+}
+
+.contactos a {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+}
+
+.contactos a:hover {
+  border-color: var(--acento);
+}
+
+.contactos span {
+  color: var(--suave);
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+/* ---------- Pie ---------- */
+.pie {
+  max-width: 900px;
+  margin: 72px auto 0;
+  padding: 24px;
+  border-top: 1px solid var(--linea);
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.boton.secundario {
+  background: transparent;
+  color: var(--texto);
+  border: 1.5px solid var(--acento);
+}
+
+.estado {
+  margin-top: 22px;
+  color: var(--suave);
+  font-size: 0.95rem;
+}
+
+.punto {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #2ecc71;
+}
+
+.techs {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.techs li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.techs img {
+  width: 20px;
+  height: 20px;
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--acento);
+}
+/* ---------- Celular ---------- */
+@media (max-width: 700px) {
+      .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .foto {
+    width: 140px;
+    height: 140px;
+    order: -1;
+  }
+  .header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.idioma {
+  padding: 6px 14px;
+  background: transparent;
+  color: var(--texto);
+  border: 1.5px solid var(--acento);
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.idioma:hover {
+  background: var(--acento);
+  color: var(--fondo);
+}
